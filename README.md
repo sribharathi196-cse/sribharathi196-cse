@@ -1,16 +1,23 @@
-## Hi there 👋
-
-<!--
-**sribharathi196-cse/sribharathi196-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi there 👋, I'm Bharathi
+🎓 Computer Science Student
+💻 Interested in Data Analytics, Cloud Computing, and Software Development
+🌱 Currently Learning:
+Python
+Power BI
+AWS Cloud
+Data Analytics
+🚀 Projects
+Business Insights Dashboard
+Data Cleaning & Reporting Automation
+Predictive Analytics Project
+AWS Cloud Notes
+🛠️ Skills
+Python
+Excel
+Power BI
+GitHub
+Data Visualization
+AWS Fundamentals
+📫 Connect with Me
+GitHub: https://github.com/sribharathi196-cse⁠�
+⭐ Always learning and building new projects.
